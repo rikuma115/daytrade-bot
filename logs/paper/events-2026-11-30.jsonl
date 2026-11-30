@@ -1,0 +1,9 @@
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["6166.T", "147A.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 6166［急騰の反落狙い・空売り候補］、147A［急騰の反落狙い・空売り候補］"}
+{"kind": "picks", "tickers": ["9009.T"], "detail": {"9009.T": {"decided_at": "09:53 JST", "decision": "drop", "confidence": 62, "reason": "寄り高値から下落し、VWAPの下で戻りが弱い"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 9009［外す］"}
+{"kind": "order", "ticker": "9009.T", "time": "09:55", "side": 1, "price": 1586.0, "stop_pct": 0.02, "qty": 63, "odds": null}
+{"kind": "fill", "fill": {"ticker": "9009.T", "kind": "entry", "side": 1, "qty": 63, "price": 1587.0, "time": "10:00", "reason": "新規"}}
+{"kind": "notify", "text": "買い 9009 63株 @1,587.0（10:00）"}
+{"kind": "stop", "until": "11:35"}
