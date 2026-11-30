@@ -7,3 +7,14 @@
 {"kind": "fill", "fill": {"ticker": "9009.T", "kind": "entry", "side": 1, "qty": 63, "price": 1587.0, "time": "10:00", "reason": "新規"}}
 {"kind": "notify", "text": "買い 9009 63株 @1,587.0（10:00）"}
 {"kind": "stop", "until": "11:35"}
+{"kind": "restored", "state": {"date": "2026-11-30", "entries": 1, "realized": 0.0, "traded_today": ["9009.T"], "halted": false, "halt_reason": "", "last_bar": {"6166.T": "2026-11-30T11:10:00+09:00", "147A.T": "2026-11-30T11:10:00+09:00", "9009.T": "2026-11-30T11:10:00+09:00"}, "open_entries": {"9009.T": {"price": 1587.0, "time": "10:00", "qty": 63, "side": 1}}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["6166.T", "147A.T", "9009.T"], "detail": {"9009.T": {"decided_at": "09:53 JST", "decision": "drop", "confidence": 62, "reason": "寄り高値から下落し、VWAPの下で戻りが弱い"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 6166［急騰の反落狙い・空売り候補］、147A［急騰の反落狙い・空売り候補］、9009［外す］"}
+{"kind": "fill", "fill": {"ticker": "9009.T", "kind": "exit", "side": 1, "qty": 63, "price": 1586.5, "time": "15:05", "reason": "大引け前決済"}, "pnl": -131}
+{"kind": "notify", "text": "決済 9009 大引け前決済 -131円（本日計 -131円）"}
+{"kind": "skip", "ticker": "9009.T", "time": "15:10", "side": 1, "price": 1585.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "9009.T", "time": "15:15", "side": 1, "price": 1585.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "summary", "entries": 1, "realized": -131, "halted": false}
+{"kind": "notify", "text": "📒 2026-11-30 仮想（研究用・1銘柄10万円分） 取引 1回 / 損益 -131円"}
+{"kind": "stop", "until": "15:40"}
