@@ -1,0 +1,7 @@
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["9934.T"], "detail": {"9934.T": {"decided_at": "09:53 JST", "decision": "keep", "confidence": 62, "reason": "VWAPの上で高値圏、安値を切り上げて推移。窓は+3%と控えめ"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 9934［残す］"}
+{"kind": "order", "ticker": "9934.T", "time": "09:55", "side": 1, "price": 2698.0, "stop_pct": 0.02, "qty": 37, "odds": null}
+{"kind": "fill", "fill": {"ticker": "9934.T", "kind": "entry", "side": 1, "qty": 37, "price": 2697.0, "time": "10:00", "reason": "新規"}}
+{"kind": "notify", "text": "買い 9934 37株 @2,697.0（10:00）"}
+{"kind": "stop", "until": "11:35"}
