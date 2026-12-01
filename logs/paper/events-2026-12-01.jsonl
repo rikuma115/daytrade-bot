@@ -5,3 +5,14 @@
 {"kind": "fill", "fill": {"ticker": "9934.T", "kind": "entry", "side": 1, "qty": 37, "price": 2697.0, "time": "10:00", "reason": "新規"}}
 {"kind": "notify", "text": "買い 9934 37株 @2,697.0（10:00）"}
 {"kind": "stop", "until": "11:35"}
+{"kind": "restored", "state": {"date": "2026-12-01", "entries": 1, "realized": 0.0, "traded_today": ["9934.T"], "halted": false, "halt_reason": "", "last_bar": {"9934.T": "2026-12-01T11:10:00+09:00"}, "open_entries": {"9934.T": {"price": 2697.0, "time": "10:00", "qty": 37, "side": 1}}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["9934.T"], "detail": {"9934.T": {"decided_at": "09:53 JST", "decision": "keep", "confidence": 62, "reason": "VWAPの上で高値圏、安値を切り上げて推移。窓は+3%と控えめ"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 9934［残す］"}
+{"kind": "fill", "fill": {"ticker": "9934.T", "kind": "exit", "side": 1, "qty": 37, "price": 2725.0, "time": "15:05", "reason": "大引け前決済"}, "pnl": 936}
+{"kind": "notify", "text": "決済 9934 大引け前決済 +936円（本日計 +936円）"}
+{"kind": "skip", "ticker": "9934.T", "time": "15:10", "side": 1, "price": 2723.5, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "9934.T", "time": "15:15", "side": 1, "price": 2723.5, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "summary", "entries": 1, "realized": 936, "halted": false}
+{"kind": "notify", "text": "📒 2026-12-01 仮想（研究用・1銘柄10万円分） 取引 1回 / 損益 +936円"}
+{"kind": "stop", "until": "15:40"}
