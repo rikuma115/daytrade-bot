@@ -6,3 +6,8 @@
 {"kind": "order", "ticker": "7380.T", "time": "09:55", "side": 1, "price": 2154.5, "stop_pct": 0.02, "qty": 46, "odds": null}
 {"kind": "fill", "fill": {"ticker": "7380.T", "kind": "entry", "side": 1, "qty": 46, "price": 2155.0, "time": "10:00", "reason": "新規"}}
 {"kind": "notify", "text": "買い 7380 46株 @2,155.0（10:00）"}
+{"kind": "restored", "state": {"date": "2026-12-02", "entries": 1, "realized": 0.0, "traded_today": ["7380.T"], "halted": false, "halt_reason": "", "last_bar": {"6835.T": "2026-12-02T11:00:00+09:00", "7380.T": "2026-12-02T11:00:00+09:00"}, "open_entries": {"7380.T": {"price": 2155.0, "time": "10:00", "qty": 46, "side": 1}}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["6835.T", "7380.T"], "detail": {"7380.T": {"decided_at": "09:53 JST", "decision": "keep", "confidence": 62, "reason": "始値から上昇しVWAPの上で高値圏を維持。窓は+2.6%と控えめ"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 6835［急騰の反落狙い・空売り候補］、7380［残す］"}
+{"kind": "stop", "until": "11:35"}
