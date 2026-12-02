@@ -1,0 +1,8 @@
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["6835.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 6835［急騰の反落狙い・空売り候補］"}
+{"kind": "picks", "tickers": ["7380.T"], "detail": {"7380.T": {"decided_at": "09:53 JST", "decision": "keep", "confidence": 62, "reason": "始値から上昇しVWAPの上で高値圏を維持。窓は+2.6%と控えめ"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 7380［残す］"}
+{"kind": "order", "ticker": "7380.T", "time": "09:55", "side": 1, "price": 2154.5, "stop_pct": 0.02, "qty": 46, "odds": null}
+{"kind": "fill", "fill": {"ticker": "7380.T", "kind": "entry", "side": 1, "qty": 46, "price": 2155.0, "time": "10:00", "reason": "新規"}}
+{"kind": "notify", "text": "買い 7380 46株 @2,155.0（10:00）"}
