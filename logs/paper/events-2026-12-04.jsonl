@@ -1,0 +1,9 @@
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["4658.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 4658［急騰の反落狙い・空売り候補］"}
+{"kind": "picks", "tickers": ["6849.T"], "detail": {"6849.T": {"decided_at": "09:52 JST", "decision": "drop", "confidence": 60, "reason": "窓+0.2%で値動きなくVWAP下、出来高も薄く上値の勢いなし"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 6849［外す］"}
+{"kind": "order", "ticker": "6849.T", "time": "09:55", "side": 1, "price": 1487.5, "stop_pct": 0.02, "qty": 67, "odds": null}
+{"kind": "fill", "fill": {"ticker": "6849.T", "kind": "entry", "side": 1, "qty": 67, "price": 1486.5, "time": "10:00", "reason": "新規"}}
+{"kind": "notify", "text": "買い 6849 67株 @1,486.5（10:00）"}
+{"kind": "stop", "until": "11:35"}
