@@ -7,3 +7,14 @@
 {"kind": "fill", "fill": {"ticker": "6849.T", "kind": "entry", "side": 1, "qty": 67, "price": 1486.5, "time": "10:00", "reason": "新規"}}
 {"kind": "notify", "text": "買い 6849 67株 @1,486.5（10:00）"}
 {"kind": "stop", "until": "11:35"}
+{"kind": "restored", "state": {"date": "2026-12-04", "entries": 1, "realized": 0.0, "traded_today": ["6849.T"], "halted": false, "halt_reason": "", "last_bar": {"4658.T": "2026-12-04T11:10:00+09:00", "6849.T": "2026-12-04T11:10:00+09:00"}, "open_entries": {"6849.T": {"price": 1486.5, "time": "10:00", "qty": 67, "side": 1}}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["4658.T", "6849.T"], "detail": {"6849.T": {"decided_at": "09:52 JST", "decision": "drop", "confidence": 60, "reason": "窓+0.2%で値動きなくVWAP下、出来高も薄く上値の勢いなし"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 4658［急騰の反落狙い・空売り候補］、6849［外す］"}
+{"kind": "fill", "fill": {"ticker": "6849.T", "kind": "exit", "side": 1, "qty": 67, "price": 1504.0, "time": "15:05", "reason": "大引け前決済"}, "pnl": 1072}
+{"kind": "notify", "text": "決済 6849 大引け前決済 +1,072円（本日計 +1,072円）"}
+{"kind": "skip", "ticker": "6849.T", "time": "15:10", "side": 1, "price": 1508.5, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6849.T", "time": "15:15", "side": 1, "price": 1508.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "summary", "entries": 1, "realized": 1072, "halted": false}
+{"kind": "notify", "text": "📒 2026-12-04 仮想（研究用・1銘柄10万円分） 取引 1回 / 損益 +1,072円"}
+{"kind": "stop", "until": "15:40"}
