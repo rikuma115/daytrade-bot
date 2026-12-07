@@ -2,3 +2,10 @@
 {"kind": "picks", "tickers": ["3747.T", "3788.T"], "detail": {}}
 {"kind": "notify", "text": "👀 監視を始めます（研究用）: 3747［急騰の反落狙い・空売り候補］、3788［急騰の反落狙い・空売り候補］"}
 {"kind": "stop", "until": "11:35"}
+{"kind": "restored", "state": {"date": "2026-12-07", "entries": 0, "realized": 0.0, "traded_today": [], "halted": false, "halt_reason": "", "last_bar": {"3747.T": "2026-12-07T11:10:00+09:00", "3788.T": "2026-12-07T11:10:00+09:00"}, "open_entries": {}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["3747.T", "3788.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 3747［急騰の反落狙い・空売り候補］、3788［急騰の反落狙い・空売り候補］"}
+{"kind": "summary", "entries": 0, "realized": 0, "halted": false}
+{"kind": "notify", "text": "📒 2026-12-07 仮想（研究用・1銘柄10万円分） 取引 0回 / 損益 +0円"}
+{"kind": "stop", "until": "15:40"}
