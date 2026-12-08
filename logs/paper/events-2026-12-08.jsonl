@@ -1,0 +1,16 @@
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["3371.T"], "detail": {"3371.T": {"decided_at": "09:52 JST", "decision": "keep", "confidence": 58, "reason": "窓+4.7%を維持しVWAP上で推移、出来高も1日平均の大半に到達。寄り天ではない"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 3371［残す］"}
+{"kind": "order", "ticker": "3371.T", "time": "09:55", "side": 1, "price": 2253.0, "stop_pct": 0.02, "qty": 44, "odds": null}
+{"kind": "fill", "fill": {"ticker": "3371.T", "kind": "entry", "side": 1, "qty": 44, "price": 2257.0, "time": "10:00", "reason": "新規"}}
+{"kind": "notify", "text": "買い 3371 44株 @2,257.0（10:00）"}
+{"kind": "fill", "fill": {"ticker": "3371.T", "kind": "exit", "side": 1, "qty": 44, "price": 2211.86, "time": "10:35", "reason": "損切り"}, "pnl": -2084}
+{"kind": "notify", "text": "決済 3371 損切り -2,084円（本日計 -2,084円）"}
+{"kind": "skip", "ticker": "3371.T", "time": "10:40", "side": 1, "price": 2212.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "10:45", "side": 1, "price": 2213.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "10:50", "side": 1, "price": 2207.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "10:55", "side": 1, "price": 2211.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "11:00", "side": 1, "price": 2214.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "11:05", "side": 1, "price": 2218.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "11:10", "side": 1, "price": 2222.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "stop", "until": "11:35"}

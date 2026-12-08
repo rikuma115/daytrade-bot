@@ -7,3 +7,4 @@ date,ticker,side,qty,entry_time,entry,exit_time,exit,reason,pnl,ret,mode,strateg
 2026-12-01,9934.T,1,37,10:00,2697.0,15:05,2725.0,大引け前決済,936,0.00938,paper,picks-research:keep
 2026-12-02,7380.T,1,46,10:00,2155.0,13:30,2111.9,損切り,-2081,-0.02099,paper,picks-research:keep
 2026-12-04,6849.T,1,67,10:00,1486.5,15:05,1504.0,大引け前決済,1072,0.01077,paper,picks-research:drop
+2026-12-08,3371.T,1,44,10:00,2257.0,10:35,2211.86,損切り,-2084,-0.02099,paper,picks-research:keep
