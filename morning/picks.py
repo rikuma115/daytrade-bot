@@ -68,6 +68,17 @@ def notify(path: str):
         errs = n.send("\n".join(lines), title="寄り付き後の見直し")
         print("送信しました" if not errs else errs)
         return
+    if d.get("mode") == "rules":
+        fade = d.get("fade_candidates", [])
+        lines = [f"🌅 {d['date']} 今日の準備（仮想・研究用）", f"海外: {d['market_view']}"]
+        if fade:
+            lines.append("急騰の反落狙い（空売り）の候補。今日の寄り付きが前日終値+5%以上で始まったら、9時台に仮想で空売りします:")
+            lines += [f"・{c['code']} {c['name']}（前日 {c['prev_ret'] * 100:+.0f}%）" for c in fade]
+        else:
+            lines.append("今日は空売りの候補なし（前日+10%以上の銘柄がない）")
+        errs = n.send("\n".join(lines), title="今日の準備")
+        print("送信しました" if not errs else errs)
+        return
     longs = [p for p in d["picks"] if p["action"] == "long"]
     avoids = [p for p in d["picks"] if p["action"] == "avoid"]
     lines = [f"🌅 {d['date']} Claudeの注目銘柄（記録のみ・売買はしません）", f"地合い: {d['market_view']}"]
