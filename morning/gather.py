@@ -123,6 +123,7 @@ def pdf_head(url: str) -> str:
 
 MOVERS = ROOT / "morning" / "movers_universe.tsv"
 MAX_MOVERS = 20
+LIQUID = ROOT / "morning" / "movers_liquid.txt"   # 売買代金の条件を満たした銘柄（1週間ごとに作り直す）
 MIN_PRICE_MOVERS = 200   # 株価が低すぎる銘柄は、1円の動きで1〜2%動いて売買の損が大きいので除く
 
 
@@ -151,31 +152,52 @@ def movers(d: dt.date, cap: int, exclude: set[str]) -> pd.DataFrame:
     import yfinance as yf
     uni = _movers_universe()
     codes = [c for c in uni if c not in exclude]
+    # 約4,500銘柄を毎朝全部調べると時間がかかるので、売買代金の条件を満たした銘柄の一覧を1週間使い回す
+    full_scan = True
+    if LIQUID.exists():
+        head, *liquid = LIQUID.read_text(encoding="utf-8").split()
+        if (d - dt.date.fromisoformat(head)).days < 7:
+            codes = [c for c in codes if c in set(liquid)]
+            full_scan = False
     if not codes:
         return pd.DataFrame()
-    px = yf.download([f"{c}.T" for c in codes], period="2mo", interval="1d", progress=False,
-                     auto_adjust=False, group_by="ticker", threads=True)
-    prev = prev_trading_day(d)
-    rows = []
-    for c in codes:
-        t = f"{c}.T"
-        if t not in px.columns.get_level_values(0):
+    # 約4,000銘柄あるので、400銘柄ずつに分けて取得する（一度に取ると失敗しやすい）
+    frames = {}
+    for i in range(0, len(codes), 400):
+        chunk = codes[i:i + 400]
+        try:
+            px = yf.download([f"{c}.T" for c in chunk], period="2mo", interval="1d", progress=False,
+                             auto_adjust=False, group_by="ticker", threads=True)
+        except Exception:  # noqa: BLE001
             continue
-        p = px[t].dropna(subset=["Close", "Volume"])
+        for c in chunk:
+            if f"{c}.T" in px.columns.get_level_values(0):
+                frames[c] = px[f"{c}.T"]
+    prev = prev_trading_day(d)
+    rows, liquid = [], []
+    for c in codes:
+        if c not in frames:
+            continue
+        p = frames[c].dropna(subset=["Close", "Volume"])
         p = p[[i.date() <= prev for i in p.index]]
         if len(p) < 21 or p.index[-1].date() != prev:
             continue
         last, before = p.iloc[-1], p.iloc[-21:-1]
         avg_vol = before["Volume"].mean()
         turnover = float((before["Close"] * before["Volume"]).mean())
-        if (avg_vol <= 0 or turnover < MIN_TURNOVER or last["Close"] * 100 > cap
-                or last["Close"] < MIN_PRICE_MOVERS):
-            continue
+        if turnover >= MIN_TURNOVER * 0.5:
+            liquid.append(c)
         ret = float(last["Close"] / p["Close"].iloc[-2] - 1)
+        # 前日+10%以上（空売りの研究の候補）は、研究用の売買が1銘柄10万円分なので、株価の上限をかけない
+        too_expensive = last["Close"] * 100 > cap and ret < 0.10
+        if avg_vol <= 0 or turnover < MIN_TURNOVER or too_expensive or last["Close"] < MIN_PRICE_MOVERS:
+            continue
         vr = float(last["Volume"] / avg_vol)
         if (abs(ret) >= 0.05 and vr >= 2) or vr >= 4:
             rows.append({"code": c, "name": uni[c], "ret": ret, "vol_ratio": vr,
                          "prev_close": float(last["Close"]), "turnover": turnover})
+    if full_scan and liquid:
+        LIQUID.write_text(f"{d}\n" + "\n".join(sorted(liquid)) + "\n", encoding="utf-8")
     m = pd.DataFrame(rows)
     if m.empty:
         return m
