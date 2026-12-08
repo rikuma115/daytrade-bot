@@ -14,3 +14,48 @@
 {"kind": "skip", "ticker": "3371.T", "time": "11:05", "side": 1, "price": 2218.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
 {"kind": "skip", "ticker": "3371.T", "time": "11:10", "side": 1, "price": 2222.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
 {"kind": "stop", "until": "11:35"}
+{"kind": "restored", "state": {"date": "2026-12-08", "entries": 1, "realized": -2084.474919999994, "traded_today": ["3371.T"], "halted": false, "halt_reason": "", "last_bar": {"3371.T": "2026-12-08T11:10:00+09:00"}, "open_entries": {}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["3371.T"], "detail": {"3371.T": {"decided_at": "09:52 JST", "decision": "keep", "confidence": 58, "reason": "窓+4.7%を維持しVWAP上で推移、出来高も1日平均の大半に到達。寄り天ではない"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 3371［残す］"}
+{"kind": "skip", "ticker": "3371.T", "time": "11:15", "side": 1, "price": 2214.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "11:20", "side": 1, "price": 2211.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "11:25", "side": 1, "price": 2203.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "11:30", "side": 1, "price": 2205.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "12:30", "side": 1, "price": 2205.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "12:35", "side": 1, "price": 2194.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "12:40", "side": 1, "price": 2185.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "12:45", "side": 1, "price": 2182.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "12:50", "side": 1, "price": 2187.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "12:55", "side": 1, "price": 2183.0, "stop_pct": 0.02, "reason": "同じ銘柄を保有中か注文中、または今日すでに売買した"}
+{"kind": "skip", "ticker": "3371.T", "time": "13:00", "side": 1, "price": 2187.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "13:05", "side": 1, "price": 2186.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "13:10", "side": 1, "price": 2186.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "13:15", "side": 1, "price": 2187.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "13:20", "side": 1, "price": 2183.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "13:25", "side": 1, "price": 2178.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "13:30", "side": 1, "price": 2175.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "13:35", "side": 1, "price": 2175.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "13:40", "side": 1, "price": 2177.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "13:45", "side": 1, "price": 2180.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "13:50", "side": 1, "price": 2179.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "13:55", "side": 1, "price": 2181.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "14:00", "side": 1, "price": 2183.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "14:05", "side": 1, "price": 2181.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "14:10", "side": 1, "price": 2183.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "14:15", "side": 1, "price": 2185.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "14:20", "side": 1, "price": 2187.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "14:25", "side": 1, "price": 2188.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "14:30", "side": 1, "price": 2187.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "14:35", "side": 1, "price": 2186.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "14:40", "side": 1, "price": 2186.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "14:45", "side": 1, "price": 2178.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "14:50", "side": 1, "price": 2182.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "14:55", "side": 1, "price": 2180.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "15:00", "side": 1, "price": 2175.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "15:05", "side": 1, "price": 2174.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "15:10", "side": 1, "price": 2172.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3371.T", "time": "15:15", "side": 1, "price": 2167.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "summary", "entries": 1, "realized": -2084, "halted": false}
+{"kind": "notify", "text": "📒 2026-12-08 仮想（研究用・1銘柄10万円分） 取引 1回 / 損益 -2,084円"}
+{"kind": "stop", "until": "15:40"}
