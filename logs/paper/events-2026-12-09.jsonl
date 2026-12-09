@@ -30,3 +30,18 @@
 {"kind": "fill", "fill": {"ticker": "3858.T", "kind": "entry", "side": -1, "qty": 133, "price": 749.0, "time": "09:35", "reason": "新規"}}
 {"kind": "notify", "text": "空売り 3858 133株 @749.0（09:35）"}
 {"kind": "stop", "until": "11:35"}
+{"kind": "restored", "state": {"date": "2026-12-09", "entries": 4, "realized": 0.0, "traded_today": ["6522.T", "4260.T", "462A.T", "3858.T"], "halted": false, "halt_reason": "", "last_bar": {"4238.T": "2026-12-09T11:10:00+09:00", "4260.T": "2026-12-09T11:10:00+09:00", "4498.T": "2026-12-09T11:10:00+09:00", "3858.T": "2026-12-09T11:10:00+09:00", "6522.T": "2026-12-09T11:10:00+09:00", "462A.T": "2026-12-09T11:10:00+09:00"}, "open_entries": {"6522.T": {"price": 768.0, "time": "09:35", "qty": 130, "side": -1}, "4260.T": {"price": 343.0, "time": "09:35", "qty": 291, "side": -1}, "462A.T": {"price": 227.0, "time": "09:35", "qty": 438, "side": -1}, "3858.T": {"price": 749.0, "time": "09:35", "qty": 133, "side": -1}}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["4238.T", "6522.T", "4260.T", "4498.T", "462A.T", "3858.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 4238［急騰の反落狙い・空売り候補］、6522［急騰の反落狙い・空売り候補］、4260［急騰の反落狙い・空売り候補］、4498［急騰の反落狙い・空売り候補］、462A［急騰の反落狙い・空売り候補］、3858［急騰の反落狙い・空売り候補］"}
+{"kind": "fill", "fill": {"ticker": "6522.T", "kind": "exit", "side": -1, "qty": 130, "price": 757.0, "time": "15:05", "reason": "大引け前決済"}, "pnl": 1331}
+{"kind": "notify", "text": "決済 6522 大引け前決済 +1,331円（本日計 +1,331円）"}
+{"kind": "fill", "fill": {"ticker": "4260.T", "kind": "exit", "side": -1, "qty": 291, "price": 276.0, "time": "15:05", "reason": "大引け前決済"}, "pnl": 19407}
+{"kind": "notify", "text": "決済 4260 大引け前決済 +19,407円（本日計 +20,738円）"}
+{"kind": "fill", "fill": {"ticker": "462A.T", "kind": "exit", "side": -1, "qty": 438, "price": 191.0, "time": "15:05", "reason": "大引け前決済"}, "pnl": 15676}
+{"kind": "notify", "text": "決済 462A 大引け前決済 +15,676円（本日計 +36,414円）"}
+{"kind": "fill", "fill": {"ticker": "3858.T", "kind": "exit", "side": -1, "qty": 133, "price": 691.0, "time": "15:05", "reason": "大引け前決済"}, "pnl": 7618}
+{"kind": "notify", "text": "決済 3858 大引け前決済 +7,618円（本日計 +44,033円）"}
+{"kind": "summary", "entries": 4, "realized": 44033, "halted": false}
+{"kind": "notify", "text": "📒 2026-12-09 仮想（研究用・1銘柄10万円分） 取引 4回 / 損益 +44,033円"}
+{"kind": "stop", "until": "15:40"}
