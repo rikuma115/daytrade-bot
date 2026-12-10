@@ -1,1 +1,10 @@
 {"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["6838.T", "338A.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 6838［急騰の反落狙い・空売り候補］、338A［急騰の反落狙い・空売り候補］"}
+{"kind": "picks", "tickers": ["5032.T"], "detail": {"5032.T": {"decided_at": "10:30", "decision": "none", "confidence": 60, "reason": "通期営業益を従来上限超えの230億円へ上方修正し配当も修正。流動性十分だが窓上げで織り込まれる懸念"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 5032［見直しなし］"}
+{"kind": "order", "ticker": "5032.T", "time": "10:30", "side": 1, "price": 3320.0, "stop_pct": 0.02, "qty": 30, "odds": null}
+{"kind": "fill", "fill": {"ticker": "5032.T", "kind": "entry", "side": 1, "qty": 30, "price": 3325.0, "time": "10:35", "reason": "新規"}}
+{"kind": "notify", "text": "買い 5032 30株 @3,325.0（10:35）"}
+{"kind": "stop", "until": "11:35"}
