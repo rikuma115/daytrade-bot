@@ -8,3 +8,14 @@
 {"kind": "fill", "fill": {"ticker": "5032.T", "kind": "entry", "side": 1, "qty": 30, "price": 3325.0, "time": "10:35", "reason": "新規"}}
 {"kind": "notify", "text": "買い 5032 30株 @3,325.0（10:35）"}
 {"kind": "stop", "until": "11:35"}
+{"kind": "restored", "state": {"date": "2026-12-10", "entries": 1, "realized": 0.0, "traded_today": ["5032.T"], "halted": false, "halt_reason": "", "last_bar": {"6838.T": "2026-12-10T11:10:00+09:00", "338A.T": "2026-12-10T11:10:00+09:00", "5032.T": "2026-12-10T11:10:00+09:00"}, "open_entries": {"5032.T": {"price": 3325.0, "time": "10:35", "qty": 30, "side": 1}}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["6838.T", "338A.T", "5032.T"], "detail": {"5032.T": {"decided_at": "10:30", "decision": "none", "confidence": 60, "reason": "通期営業益を従来上限超えの230億円へ上方修正し配当も修正。流動性十分だが窓上げで織り込まれる懸念"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 6838［急騰の反落狙い・空売り候補］、338A［急騰の反落狙い・空売り候補］、5032［見直しなし］"}
+{"kind": "fill", "fill": {"ticker": "5032.T", "kind": "exit", "side": 1, "qty": 30, "price": 3400.0, "time": "15:05", "reason": "大引け前決済"}, "pnl": 2149}
+{"kind": "notify", "text": "決済 5032 大引け前決済 +2,149円（本日計 +2,149円）"}
+{"kind": "skip", "ticker": "5032.T", "time": "15:10", "side": 1, "price": 3385.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5032.T", "time": "15:15", "side": 1, "price": 3390.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "summary", "entries": 1, "realized": 2149, "halted": false}
+{"kind": "notify", "text": "📒 2026-12-10 仮想（研究用・1銘柄10万円分） 取引 1回 / 損益 +2,149円"}
+{"kind": "stop", "until": "15:40"}
