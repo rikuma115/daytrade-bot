@@ -1,1 +1,5 @@
 {"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["5032.T", "281A.T", "5010.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 5032［急騰の反落狙い・空売り候補］、281A［急騰の反落狙い・空売り候補］、5010［急騰の反落狙い・空売り候補］"}
+{"kind": "stop", "until": "11:35"}
