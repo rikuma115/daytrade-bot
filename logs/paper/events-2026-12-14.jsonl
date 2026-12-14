@@ -1,0 +1,16 @@
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["1433.T", "215A.T", "7777.T", "2216.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 1433［急騰の反落狙い・空売り候補］、215A［急騰の反落狙い・空売り候補］、7777［急騰の反落狙い・空売り候補］、2216［急騰の反落狙い・空売り候補］"}
+{"kind": "skip", "ticker": "2216.T", "time": "09:10", "side": -1, "price": 1553.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "2216.T", "time": "09:15", "side": -1, "price": 1568.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "2216.T", "time": "09:20", "side": -1, "price": 1571.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "2216.T", "time": "09:25", "side": -1, "price": 1617.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "order", "ticker": "2216.T", "time": "09:30", "side": -1, "price": 1658.0, "stop_pct": 0.08, "qty": 60, "odds": null}
+{"kind": "fill", "fill": {"ticker": "2216.T", "kind": "entry", "side": -1, "qty": 60, "price": 1656.0, "time": "09:35", "reason": "新規"}}
+{"kind": "notify", "text": "空売り 2216 60株 @1,656.0（09:35）"}
+{"kind": "picks", "tickers": ["6309.T"], "detail": {"6309.T": {"decided_at": "10:30", "decision": "none", "confidence": 62, "reason": "期末配当を40→43円へ増配、純利益+19.6%の増益決算。還元色があり流動性も一定。翌期予想は未確認"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 6309［見直しなし］"}
+{"kind": "order", "ticker": "6309.T", "time": "10:30", "side": 1, "price": 2007.0, "stop_pct": 0.02, "qty": 49, "odds": null}
+{"kind": "fill", "fill": {"ticker": "6309.T", "kind": "entry", "side": 1, "qty": 49, "price": 2007.0, "time": "10:35", "reason": "新規"}}
+{"kind": "notify", "text": "買い 6309 49株 @2,007.0（10:35）"}
+{"kind": "stop", "until": "11:35"}
