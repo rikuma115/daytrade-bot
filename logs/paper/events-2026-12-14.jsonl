@@ -14,3 +14,35 @@
 {"kind": "fill", "fill": {"ticker": "6309.T", "kind": "entry", "side": 1, "qty": 49, "price": 2007.0, "time": "10:35", "reason": "新規"}}
 {"kind": "notify", "text": "買い 6309 49株 @2,007.0（10:35）"}
 {"kind": "stop", "until": "11:35"}
+{"kind": "restored", "state": {"date": "2026-12-14", "entries": 2, "realized": 0.0, "traded_today": ["2216.T", "6309.T"], "halted": false, "halt_reason": "", "last_bar": {"1433.T": "2026-12-14T11:10:00+09:00", "215A.T": "2026-12-14T11:10:00+09:00", "7777.T": "2026-12-14T11:10:00+09:00", "2216.T": "2026-12-14T11:10:00+09:00", "6309.T": "2026-12-14T11:10:00+09:00"}, "open_entries": {"2216.T": {"price": 1656.0, "time": "09:35", "qty": 60, "side": -1}, "6309.T": {"price": 2007.0, "time": "10:35", "qty": 49, "side": 1}}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["1433.T", "215A.T", "7777.T", "2216.T", "6309.T"], "detail": {"6309.T": {"decided_at": "10:30", "decision": "none", "confidence": 62, "reason": "期末配当を40→43円へ増配、純利益+19.6%の増益決算。還元色があり流動性も一定。翌期予想は未確認"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 1433［急騰の反落狙い・空売り候補］、215A［急騰の反落狙い・空売り候補］、7777［急騰の反落狙い・空売り候補］、2216［急騰の反落狙い・空売り候補］、6309［見直しなし］"}
+{"kind": "fill", "fill": {"ticker": "6309.T", "kind": "exit", "side": 1, "qty": 49, "price": 1966.86, "time": "13:30", "reason": "損切り"}, "pnl": -2064}
+{"kind": "notify", "text": "決済 6309 損切り -2,064円（本日計 -2,064円）"}
+{"kind": "skip", "ticker": "6309.T", "time": "13:35", "side": 1, "price": 1963.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "13:40", "side": 1, "price": 1962.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "13:45", "side": 1, "price": 1963.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "13:50", "side": 1, "price": 1965.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "13:55", "side": 1, "price": 1964.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "14:00", "side": 1, "price": 1965.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "14:05", "side": 1, "price": 1963.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "14:10", "side": 1, "price": 1963.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "14:15", "side": 1, "price": 1962.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "14:20", "side": 1, "price": 1966.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "14:25", "side": 1, "price": 1964.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "14:30", "side": 1, "price": 1965.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "14:35", "side": 1, "price": 1965.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "14:40", "side": 1, "price": 1969.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "14:45", "side": 1, "price": 1970.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "14:50", "side": 1, "price": 1971.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "14:55", "side": 1, "price": 1970.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "15:00", "side": 1, "price": 1973.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "fill", "fill": {"ticker": "2216.T", "kind": "exit", "side": -1, "qty": 60, "price": 1700.0, "time": "15:05", "reason": "大引け前決済"}, "pnl": -2741}
+{"kind": "notify", "text": "決済 2216 大引け前決済 -2,741円（本日計 -4,805円）"}
+{"kind": "skip", "ticker": "6309.T", "time": "15:05", "side": 1, "price": 1973.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "15:10", "side": 1, "price": 1976.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "6309.T", "time": "15:15", "side": 1, "price": 1976.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "summary", "entries": 2, "realized": -4805, "halted": false}
+{"kind": "notify", "text": "📒 2026-12-14 仮想（研究用・1銘柄10万円分） 取引 2回 / 損益 -4,805円"}
+{"kind": "stop", "until": "15:40"}
