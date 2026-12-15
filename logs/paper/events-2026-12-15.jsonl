@@ -11,3 +11,16 @@
 {"kind": "fill", "fill": {"ticker": "7236.T", "kind": "entry", "side": 1, "qty": 66, "price": 1500.0, "time": "10:35", "reason": "新規"}}
 {"kind": "notify", "text": "買い 7236 66株 @1,500.0（10:35）"}
 {"kind": "stop", "until": "11:35"}
+{"kind": "restored", "state": {"date": "2026-12-15", "entries": 1, "realized": 0.0, "traded_today": ["7236.T"], "halted": false, "halt_reason": "", "last_bar": {"2216.T": "2026-12-15T11:10:00+09:00", "9632.T": "2026-12-15T11:10:00+09:00", "4572.T": "2026-12-15T11:10:00+09:00", "9369.T": "2026-12-15T11:10:00+09:00", "4552.T": "2026-12-15T11:10:00+09:00", "6838.T": "2026-12-15T11:10:00+09:00", "7777.T": "2026-12-15T11:10:00+09:00", "5591.T": "2026-12-15T11:00:00+09:00", "3733.T": "2026-12-15T10:50:00+09:00", "7236.T": "2026-12-15T11:10:00+09:00"}, "open_entries": {"7236.T": {"price": 1500.0, "time": "10:35", "qty": 66, "side": 1}}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["2216.T", "9632.T", "4572.T", "9369.T", "4552.T", "3733.T", "6838.T", "7777.T", "5591.T", "6037.T", "7236.T"], "detail": {"6037.T": {"decided_at": "10:30", "decision": "none", "confidence": 60, "reason": "年間配当を16→40円へ大幅増配し配当性向50%方針へ変更。増益決算も良好だが売買代金が薄く値動きに注意"}, "7236.T": {"decided_at": "10:30", "decision": "none", "confidence": 60, "reason": "自己株式を最大85万株取得する決議で資本効率と還元を強化。売買代金4億円で流動性は一定。規模の比率は未確認"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 2216［急騰の反落狙い・空売り候補］、9632［急騰の反落狙い・空売り候補］、4572［急騰の反落狙い・空売り候補］、9369［急騰の反落狙い・空売り候補］、4552［急騰の反落狙い・空売り候補］、3733［急騰の反落狙い・空売り候補］、6838［急騰の反落狙い・空売り候補］、7777［急騰の反落狙い・空売り候補］、5591［急騰の反落狙い・空売り候補］、6037［見直しなし］、7236［見直しなし］"}
+{"kind": "fill", "fill": {"ticker": "7236.T", "kind": "exit", "side": 1, "qty": 66, "price": 1527.0, "time": "15:05", "reason": "大引け前決済"}, "pnl": 1682}
+{"kind": "notify", "text": "決済 7236 大引け前決済 +1,682円（本日計 +1,682円）"}
+{"kind": "notify_error", "error": "ntfy: HTTP Error 429: Too Many Requests"}
+{"kind": "skip", "ticker": "7236.T", "time": "15:10", "side": 1, "price": 1526.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "7236.T", "time": "15:15", "side": 1, "price": 1523.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "summary", "entries": 1, "realized": 1682, "halted": false}
+{"kind": "notify", "text": "📒 2026-12-15 仮想（研究用・1銘柄10万円分） 取引 1回 / 損益 +1,682円"}
+{"kind": "notify_error", "error": "ntfy: HTTP Error 429: Too Many Requests"}
+{"kind": "stop", "until": "15:40"}
