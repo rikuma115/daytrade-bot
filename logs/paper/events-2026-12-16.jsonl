@@ -1,1 +1,13 @@
 {"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["6145.T", "4493.T", "4260.T", "4395.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 6145［急騰の反落狙い・空売り候補］、4493［急騰の反落狙い・空売り候補］、4260［急騰の反落狙い・空売り候補］、4395［急騰の反落狙い・空売り候補］"}
+{"kind": "picks", "tickers": ["4666.T", "5830.T"], "detail": {"4666.T": {"decided_at": "10:30", "decision": "none", "confidence": 62, "reason": "純利益2.1倍の決算と同時に自社株買い（上限100億円、発行済4.1%）。流動性十分で還元材料は比較的強い"}, "5830.T": {"decided_at": "10:30", "decision": "none", "confidence": 58, "reason": "自社株買い（上限200億円、発行済2.0%）を決議。流動性は高いが規模は日々の売買に対し小さめ"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 4666［見直しなし］、5830［見直しなし］"}
+{"kind": "order", "ticker": "4666.T", "time": "10:30", "side": 1, "price": 1786.5, "stop_pct": 0.02, "qty": 55, "odds": null}
+{"kind": "order", "ticker": "5830.T", "time": "10:30", "side": 1, "price": 2818.0, "stop_pct": 0.02, "qty": 35, "odds": null}
+{"kind": "fill", "fill": {"ticker": "4666.T", "kind": "entry", "side": 1, "qty": 55, "price": 1786.5, "time": "10:35", "reason": "新規"}}
+{"kind": "notify", "text": "買い 4666 55株 @1,786.5（10:35）"}
+{"kind": "fill", "fill": {"ticker": "5830.T", "kind": "entry", "side": 1, "qty": 35, "price": 2817.0, "time": "10:35", "reason": "新規"}}
+{"kind": "notify", "text": "買い 5830 35株 @2,817.0（10:35）"}
+{"kind": "stop", "until": "11:35"}
