@@ -11,3 +11,18 @@
 {"kind": "fill", "fill": {"ticker": "5830.T", "kind": "entry", "side": 1, "qty": 35, "price": 2817.0, "time": "10:35", "reason": "新規"}}
 {"kind": "notify", "text": "買い 5830 35株 @2,817.0（10:35）"}
 {"kind": "stop", "until": "11:35"}
+{"kind": "restored", "state": {"date": "2026-12-16", "entries": 2, "realized": 0.0, "traded_today": ["4666.T", "5830.T"], "halted": false, "halt_reason": "", "last_bar": {"6145.T": "2026-12-16T11:10:00+09:00", "4493.T": "2026-12-16T11:10:00+09:00", "4260.T": "2026-12-16T11:10:00+09:00", "4395.T": "2026-12-16T11:10:00+09:00", "4666.T": "2026-12-16T11:10:00+09:00", "5830.T": "2026-12-16T11:10:00+09:00"}, "open_entries": {"4666.T": {"price": 1786.5, "time": "10:35", "qty": 55, "side": 1}, "5830.T": {"price": 2817.0, "time": "10:35", "qty": 35, "side": 1}}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["6145.T", "4493.T", "4260.T", "4395.T", "4666.T", "5830.T"], "detail": {"4666.T": {"decided_at": "10:30", "decision": "none", "confidence": 62, "reason": "純利益2.1倍の決算と同時に自社株買い（上限100億円、発行済4.1%）。流動性十分で還元材料は比較的強い"}, "5830.T": {"decided_at": "10:30", "decision": "none", "confidence": 58, "reason": "自社株買い（上限200億円、発行済2.0%）を決議。流動性は高いが規模は日々の売買に対し小さめ"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 6145［急騰の反落狙い・空売り候補］、4493［急騰の反落狙い・空売り候補］、4260［急騰の反落狙い・空売り候補］、4395［急騰の反落狙い・空売り候補］、4666［見直しなし］、5830［見直しなし］"}
+{"kind": "fill", "fill": {"ticker": "4666.T", "kind": "exit", "side": 1, "qty": 55, "price": 1804.5, "time": "15:05", "reason": "大引け前決済"}, "pnl": 891}
+{"kind": "notify", "text": "決済 4666 大引け前決済 +891円（本日計 +891円）"}
+{"kind": "fill", "fill": {"ticker": "5830.T", "kind": "exit", "side": 1, "qty": 35, "price": 2854.5, "time": "15:05", "reason": "大引け前決済"}, "pnl": 1213}
+{"kind": "notify", "text": "決済 5830 大引け前決済 +1,213円（本日計 +2,104円）"}
+{"kind": "skip", "ticker": "4666.T", "time": "15:10", "side": 1, "price": 1805.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5830.T", "time": "15:10", "side": 1, "price": 2843.5, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "4666.T", "time": "15:15", "side": 1, "price": 1804.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5830.T", "time": "15:15", "side": 1, "price": 2839.5, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "summary", "entries": 2, "realized": 2104, "halted": false}
+{"kind": "notify", "text": "📒 2026-12-16 仮想（研究用・1銘柄10万円分） 取引 2回 / 損益 +2,104円"}
+{"kind": "stop", "until": "15:40"}
