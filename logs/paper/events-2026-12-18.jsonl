@@ -7,3 +7,14 @@
 {"kind": "fill", "fill": {"ticker": "5331.T", "kind": "entry", "side": 1, "qty": 32, "price": 3055.0, "time": "10:35", "reason": "新規"}}
 {"kind": "notify", "text": "買い 5331 32株 @3,055.0（10:35）"}
 {"kind": "stop", "until": "11:35"}
+{"kind": "restored", "state": {"date": "2026-12-18", "entries": 1, "realized": 0.0, "traded_today": ["5331.T"], "halted": false, "halt_reason": "", "last_bar": {"634A.T": "2026-12-18T11:10:00+09:00", "3415.T": "2026-12-18T11:10:00+09:00", "6324.T": "2026-12-18T11:10:00+09:00", "4174.T": "2026-12-18T11:05:00+09:00", "4587.T": "2026-12-18T11:10:00+09:00", "5331.T": "2026-12-18T11:10:00+09:00"}, "open_entries": {"5331.T": {"price": 3055.0, "time": "10:35", "qty": 32, "side": 1}}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["634A.T", "3415.T", "6324.T", "4174.T", "4587.T", "5331.T"], "detail": {"5331.T": {"decided_at": "10:30", "decision": "none", "confidence": 60, "reason": "自己株式を上限50億円(発行済4.0%)取得すると決議。還元強化で流動性も一定。急騰相場で寄り高の懸念あり"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 634A［急騰の反落狙い・空売り候補］、3415［急騰の反落狙い・空売り候補］、6324［急騰の反落狙い・空売り候補］、4174［急騰の反落狙い・空売り候補］、4587［急騰の反落狙い・空売り候補］、5331［見直しなし］"}
+{"kind": "fill", "fill": {"ticker": "5331.T", "kind": "exit", "side": 1, "qty": 32, "price": 3035.0, "time": "15:05", "reason": "大引け前決済"}, "pnl": -737}
+{"kind": "notify", "text": "決済 5331 大引け前決済 -737円（本日計 -737円）"}
+{"kind": "skip", "ticker": "5331.T", "time": "15:10", "side": 1, "price": 3035.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5331.T", "time": "15:15", "side": 1, "price": 3035.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "summary", "entries": 1, "realized": -737, "halted": false}
+{"kind": "notify", "text": "📒 2026-12-18 仮想（研究用・1銘柄10万円分） 取引 1回 / 損益 -737円"}
+{"kind": "stop", "until": "15:40"}
