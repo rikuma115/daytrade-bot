@@ -1,0 +1,9 @@
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["634A.T", "3415.T", "6324.T", "4174.T", "4587.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 634A［急騰の反落狙い・空売り候補］、3415［急騰の反落狙い・空売り候補］、6324［急騰の反落狙い・空売り候補］、4174［急騰の反落狙い・空売り候補］、4587［急騰の反落狙い・空売り候補］"}
+{"kind": "picks", "tickers": ["5331.T"], "detail": {"5331.T": {"decided_at": "10:30", "decision": "none", "confidence": 60, "reason": "自己株式を上限50億円(発行済4.0%)取得すると決議。還元強化で流動性も一定。急騰相場で寄り高の懸念あり"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 5331［見直しなし］"}
+{"kind": "order", "ticker": "5331.T", "time": "10:30", "side": 1, "price": 3050.0, "stop_pct": 0.02, "qty": 32, "odds": null}
+{"kind": "fill", "fill": {"ticker": "5331.T", "kind": "entry", "side": 1, "qty": 32, "price": 3055.0, "time": "10:35", "reason": "新規"}}
+{"kind": "notify", "text": "買い 5331 32株 @3,055.0（10:35）"}
+{"kind": "stop", "until": "11:35"}
