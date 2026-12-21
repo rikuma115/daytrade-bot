@@ -15,3 +15,16 @@
 {"kind": "fill", "fill": {"ticker": "146A.T", "kind": "entry", "side": 1, "qty": 31, "price": 3175.0, "time": "10:35", "reason": "新規"}}
 {"kind": "notify", "text": "買い 146A 31株 @3,175.0（10:35）"}
 {"kind": "stop", "until": "11:35"}
+{"kind": "restored", "state": {"date": "2026-12-21", "entries": 2, "realized": 0.0, "traded_today": ["3042.T", "146A.T"], "halted": false, "halt_reason": "", "last_bar": {"9163.T": "2026-12-21T11:10:00+09:00", "3925.T": "2026-12-21T11:05:00+09:00", "4847.T": "2026-12-21T11:10:00+09:00", "5599.T": "2026-12-21T11:10:00+09:00", "3042.T": "2026-12-21T11:10:00+09:00", "146A.T": "2026-12-21T11:10:00+09:00"}, "open_entries": {"3042.T": {"price": 940.0, "time": "09:35", "qty": 106, "side": -1}, "146A.T": {"price": 3175.0, "time": "10:35", "qty": 31, "side": 1}}, "errors": 0, "summarized": false}}
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["9163.T", "3925.T", "4847.T", "5599.T", "3042.T", "146A.T"], "detail": {"146A.T": {"decided_at": "10:30", "decision": "none", "confidence": 62, "reason": "期末配当を94→124円へ増配し、配当性向20%以上の方針へ変更。利回り約4%と還元が強く流動性も一定"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 9163［急騰の反落狙い・空売り候補］、3925［急騰の反落狙い・空売り候補］、4847［急騰の反落狙い・空売り候補］、5599［急騰の反落狙い・空売り候補］、3042［急騰の反落狙い・空売り候補］、146A［見直しなし］"}
+{"kind": "fill", "fill": {"ticker": "3042.T", "kind": "exit", "side": -1, "qty": 106, "price": 935.0, "time": "15:05", "reason": "大引け前決済"}, "pnl": 431}
+{"kind": "notify", "text": "決済 3042 大引け前決済 +431円（本日計 +431円）"}
+{"kind": "fill", "fill": {"ticker": "146A.T", "kind": "exit", "side": 1, "qty": 31, "price": 3190.0, "time": "15:05", "reason": "大引け前決済"}, "pnl": 366}
+{"kind": "notify", "text": "決済 146A 大引け前決済 +366円（本日計 +797円）"}
+{"kind": "skip", "ticker": "146A.T", "time": "15:10", "side": 1, "price": 3195.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "146A.T", "time": "15:15", "side": 1, "price": 3190.0, "stop_pct": 0.02, "reason": "新規注文の時間外"}
+{"kind": "summary", "entries": 2, "realized": 797, "halted": false}
+{"kind": "notify", "text": "📒 2026-12-21 仮想（研究用・1銘柄10万円分） 取引 2回 / 損益 +797円"}
+{"kind": "stop", "until": "15:40"}
