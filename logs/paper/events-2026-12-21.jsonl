@@ -1,0 +1,17 @@
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["9163.T", "3925.T", "4847.T", "5599.T", "3042.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 9163［急騰の反落狙い・空売り候補］、3925［急騰の反落狙い・空売り候補］、4847［急騰の反落狙い・空売り候補］、5599［急騰の反落狙い・空売り候補］、3042［急騰の反落狙い・空売り候補］"}
+{"kind": "skip", "ticker": "3042.T", "time": "09:05", "side": -1, "price": 924.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3042.T", "time": "09:10", "side": -1, "price": 905.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3042.T", "time": "09:15", "side": -1, "price": 918.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3042.T", "time": "09:20", "side": -1, "price": 939.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3042.T", "time": "09:25", "side": -1, "price": 955.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "order", "ticker": "3042.T", "time": "09:30", "side": -1, "price": 940.0, "stop_pct": 0.08, "qty": 106, "odds": null}
+{"kind": "fill", "fill": {"ticker": "3042.T", "kind": "entry", "side": -1, "qty": 106, "price": 940.0, "time": "09:35", "reason": "新規"}}
+{"kind": "notify", "text": "空売り 3042 106株 @940.0（09:35）"}
+{"kind": "picks", "tickers": ["146A.T"], "detail": {"146A.T": {"decided_at": "10:30", "decision": "none", "confidence": 62, "reason": "期末配当を94→124円へ増配し、配当性向20%以上の方針へ変更。利回り約4%と還元が強く流動性も一定"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 146A［見直しなし］"}
+{"kind": "order", "ticker": "146A.T", "time": "10:30", "side": 1, "price": 3175.0, "stop_pct": 0.02, "qty": 31, "odds": null}
+{"kind": "fill", "fill": {"ticker": "146A.T", "kind": "entry", "side": 1, "qty": 31, "price": 3175.0, "time": "10:35", "reason": "新規"}}
+{"kind": "notify", "text": "買い 146A 31株 @3,175.0（10:35）"}
+{"kind": "stop", "until": "11:35"}
