@@ -1,0 +1,9 @@
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["184A.T", "604A.T", "186A.T", "3282.T", "8957.T", "3179.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 184A［急騰の反落狙い・空売り候補］、604A［急騰の反落狙い・空売り候補］、186A［急騰の反落狙い・空売り候補］、3282［急騰の反落狙い・空売り候補］、8957［急騰の反落狙い・空売り候補］、3179［急騰の反落狙い・空売り候補］"}
+{"kind": "picks", "tickers": ["1518.T"], "detail": {"1518.T": {"decided_at": "10:30", "decision": "none", "confidence": 60, "reason": "株価は割安との認識で自己株式取得枠を設定。累進配当・大幅増配の流れで買収も発表。流動性は4.6億円と十分。取得枠の規模は未確認"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 1518［見直しなし］"}
+{"kind": "order", "ticker": "1518.T", "time": "10:30", "side": 1, "price": 2469.0, "stop_pct": 0.02, "qty": 40, "odds": null}
+{"kind": "fill", "fill": {"ticker": "1518.T", "kind": "entry", "side": 1, "qty": 40, "price": 2469.0, "time": "10:35", "reason": "新規"}}
+{"kind": "notify", "text": "買い 1518 40株 @2,469.0（10:35）"}
+{"kind": "stop", "until": "11:35"}
