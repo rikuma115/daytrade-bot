@@ -1,0 +1,13 @@
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["7746.T", "4082.T", "5724.T", "7921.T", "6330.T", "7068.T", "3858.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 7746［急騰の反落狙い・空売り候補］、4082［急騰の反落狙い・空売り候補］、5724［急騰の反落狙い・空売り候補］、7921［急騰の反落狙い・空売り候補］、6330［急騰の反落狙い・空売り候補］、7068［急騰の反落狙い・空売り候補］、3858［急騰の反落狙い・空売り候補］"}
+{"kind": "skip", "ticker": "5724.T", "time": "09:10", "side": -1, "price": 2702.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5724.T", "time": "09:15", "side": -1, "price": 2551.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5724.T", "time": "09:20", "side": -1, "price": 2667.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5724.T", "time": "09:25", "side": -1, "price": 2668.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "order", "ticker": "5724.T", "time": "09:30", "side": -1, "price": 2628.0, "stop_pct": 0.08, "qty": 38, "odds": null}
+{"kind": "fill", "fill": {"ticker": "5724.T", "kind": "entry", "side": -1, "qty": 38, "price": 2630.0, "time": "09:35", "reason": "新規"}}
+{"kind": "notify", "text": "空売り 5724 38株 @2,630.0（09:35）"}
+{"kind": "fill", "fill": {"ticker": "5724.T", "kind": "exit", "side": -1, "qty": 38, "price": 2840.4, "time": "10:00", "reason": "損切り"}, "pnl": -8099}
+{"kind": "notify", "text": "決済 5724 損切り -8,099円（本日計 -8,099円）"}
+{"kind": "stop", "until": "11:35"}
