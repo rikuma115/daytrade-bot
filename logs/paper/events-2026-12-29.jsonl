@@ -1,0 +1,22 @@
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["4387.T", "5724.T", "2871.T", "6630.T", "6232.T", "6521.T", "5240.T", "3624.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 4387［急騰の反落狙い・空売り候補］、5724［急騰の反落狙い・空売り候補］、2871［急騰の反落狙い・空売り候補］、6630［急騰の反落狙い・空売り候補］、6232［急騰の反落狙い・空売り候補］、6521［急騰の反落狙い・空売り候補］、5240［急騰の反落狙い・空売り候補］、3624［急騰の反落狙い・空売り候補］"}
+{"kind": "skip", "ticker": "5240.T", "time": "09:05", "side": -1, "price": 275.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5240.T", "time": "09:10", "side": -1, "price": 284.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5240.T", "time": "09:15", "side": -1, "price": 286.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5724.T", "time": "09:20", "side": -1, "price": 3270.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5240.T", "time": "09:20", "side": -1, "price": 284.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5724.T", "time": "09:25", "side": -1, "price": 3145.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5240.T", "time": "09:25", "side": -1, "price": 294.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "order", "ticker": "5724.T", "time": "09:30", "side": -1, "price": 3230.0, "stop_pct": 0.08, "qty": 30, "odds": null}
+{"kind": "order", "ticker": "5240.T", "time": "09:30", "side": -1, "price": 289.0, "stop_pct": 0.08, "qty": 346, "odds": null}
+{"kind": "fill", "fill": {"ticker": "5724.T", "kind": "entry", "side": -1, "qty": 30, "price": 3225.0, "time": "09:35", "reason": "新規"}}
+{"kind": "notify", "text": "空売り 5724 30株 @3,225.0（09:35）"}
+{"kind": "fill", "fill": {"ticker": "5240.T", "kind": "entry", "side": -1, "qty": 346, "price": 289.0, "time": "09:35", "reason": "新規"}}
+{"kind": "notify", "text": "空売り 5240 346株 @289.0（09:35）"}
+{"kind": "picks", "tickers": ["8714.T"], "detail": {"8714.T": {"decided_at": "10:30", "decision": "none", "confidence": 60, "reason": "自己株式を上限10億円(発行済0.72%)取得すると決議。流動性は6億円で一定だが規模は小さめで、上昇余地は限定的"}}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 8714［見直しなし］"}
+{"kind": "order", "ticker": "8714.T", "time": "10:30", "side": 1, "price": 772.0, "stop_pct": 0.02, "qty": 129, "odds": null}
+{"kind": "fill", "fill": {"ticker": "8714.T", "kind": "entry", "side": 1, "qty": 129, "price": 772.0, "time": "10:35", "reason": "新規"}}
+{"kind": "notify", "text": "買い 8714 129株 @772.0（10:35）"}
+{"kind": "stop", "until": "11:35"}
