@@ -26,3 +26,6 @@ date,ticker,side,qty,entry_time,entry,exit_time,exit,reason,pnl,ret,mode,strateg
 2026-12-29,5724.T,-1,30,09:35,3225.0,15:05,3005.0,大引け前決済,6507,0.06725,paper,picks-research:fade
 2026-12-29,5240.T,-1,346,09:35,289.0,15:05,263.0,大引け前決済,8901,0.08901,paper,picks-research:fade
 2026-12-29,8714.T,1,129,10:35,772.0,15:05,779.0,大引け前決済,803,0.00806,paper,picks-research:none
+2026-12-30,4395.T,-1,57,09:35,1740.0,14:35,1879.2,損切り,-8038,-0.08104,paper,picks-research:fade
+2026-12-30,5240.T,-1,362,09:35,277.0,15:05,241.0,大引け前決済,12938,0.12903,paper,picks-research:fade
+2026-12-30,3624.T,-1,315,09:35,318.0,15:05,278.0,大引け前決済,12506,0.12485,paper,picks-research:fade
