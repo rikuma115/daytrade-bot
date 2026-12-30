@@ -1,0 +1,28 @@
+{"kind": "start", "mode": "paper", "tickers": []}
+{"kind": "picks", "tickers": ["130A.T", "4011.T", "4395.T", "6166.T", "7014.T", "2395.T", "6159.T", "5240.T", "3968.T", "3624.T", "4884.T"], "detail": {}}
+{"kind": "notify", "text": "👀 監視を始めます（研究用）: 130A［急騰の反落狙い・空売り候補］、4011［急騰の反落狙い・空売り候補］、4395［急騰の反落狙い・空売り候補］、6166［急騰の反落狙い・空売り候補］、7014［急騰の反落狙い・空売り候補］、2395［急騰の反落狙い・空売り候補］、6159［急騰の反落狙い・空売り候補］、5240［急騰の反落狙い・空売り候補］、3968［急騰の反落狙い・空売り候補］、3624［急騰の反落狙い・空売り候補］、4884［急騰の反落狙い・空売り候補］"}
+{"kind": "skip", "ticker": "4395.T", "time": "09:05", "side": -1, "price": 1784.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5240.T", "time": "09:05", "side": -1, "price": 290.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3624.T", "time": "09:05", "side": -1, "price": 343.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "4395.T", "time": "09:10", "side": -1, "price": 1681.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5240.T", "time": "09:10", "side": -1, "price": 285.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3624.T", "time": "09:10", "side": -1, "price": 335.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "4395.T", "time": "09:15", "side": -1, "price": 1723.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5240.T", "time": "09:15", "side": -1, "price": 281.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3624.T", "time": "09:15", "side": -1, "price": 315.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "4395.T", "time": "09:20", "side": -1, "price": 1731.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5240.T", "time": "09:20", "side": -1, "price": 263.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3624.T", "time": "09:20", "side": -1, "price": 313.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "4395.T", "time": "09:25", "side": -1, "price": 1767.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "5240.T", "time": "09:25", "side": -1, "price": 269.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "skip", "ticker": "3624.T", "time": "09:25", "side": -1, "price": 320.0, "stop_pct": 0.08, "reason": "新規注文の時間外"}
+{"kind": "order", "ticker": "4395.T", "time": "09:30", "side": -1, "price": 1740.0, "stop_pct": 0.08, "qty": 57, "odds": null}
+{"kind": "order", "ticker": "5240.T", "time": "09:30", "side": -1, "price": 276.0, "stop_pct": 0.08, "qty": 362, "odds": null}
+{"kind": "order", "ticker": "3624.T", "time": "09:30", "side": -1, "price": 317.0, "stop_pct": 0.08, "qty": 315, "odds": null}
+{"kind": "fill", "fill": {"ticker": "4395.T", "kind": "entry", "side": -1, "qty": 57, "price": 1740.0, "time": "09:35", "reason": "新規"}}
+{"kind": "notify", "text": "空売り 4395 57株 @1,740.0（09:35）"}
+{"kind": "fill", "fill": {"ticker": "5240.T", "kind": "entry", "side": -1, "qty": 362, "price": 277.0, "time": "09:35", "reason": "新規"}}
+{"kind": "notify", "text": "空売り 5240 362株 @277.0（09:35）"}
+{"kind": "fill", "fill": {"ticker": "3624.T", "kind": "entry", "side": -1, "qty": 315, "price": 318.0, "time": "09:35", "reason": "新規"}}
+{"kind": "notify", "text": "空売り 3624 315株 @318.0（09:35）"}
+{"kind": "stop", "until": "11:35"}
